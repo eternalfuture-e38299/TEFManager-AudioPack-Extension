@@ -2,8 +2,7 @@
 
 # 定义所有预设
 PRESETS = \
-    android-arm64-debug android-arm64-release \
-    android-arm32-debug android-arm32-release
+    android-arm64-debug android-arm64-release
 
 # 按类型分组
 RELEASE_PRESETS = $(filter %-release,$(PRESETS))
@@ -18,7 +17,6 @@ android-debug: $(filter android-%-debug,$(PRESETS))
 
 # x86_64 和 ARM64 分别编译
 arm64: $(filter %-arm64-%,$(PRESETS))
-arm32: $(filter %-arm32-%,$(PRESETS))
 
 # 编译所有
 all: $(PRESETS)
@@ -70,7 +68,6 @@ help:
 	@echo "  android-release         - Build all Android Release configurations"
 	@echo "  android-debug           - Build all Android Debug configurations"
 	@echo "  arm64                   - Build all ARM64 configurations"
-	@echo "  arm32                   - Build all ARM32 configurations"
 	@echo "  parallel                - Build all configurations in parallel"
 	@echo "  clean                   - Remove all build directories"
 	@echo ""

@@ -9,7 +9,7 @@
   "support": {
     "android": {
       "arm64": true,
-      "arm": true
+      "arm": false
     }
   }
 }
